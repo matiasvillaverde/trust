@@ -49,7 +49,7 @@ jobs:
       run: python3 scripts/build_sqlcipher.py
 
     - name: Install Rust
-      uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # pinned toolchain installer
+      uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # pinned toolchain installer
       with:
         toolchain: 1.99.1
         components: rustfmt
@@ -89,7 +89,7 @@ jobs:
       run: python3 scripts/build_sqlcipher.py
 
     - name: Install Rust
-      uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # pinned toolchain installer
+      uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # pinned toolchain installer
       with:
         toolchain: 1.99.1
         components: clippy
@@ -167,7 +167,7 @@ jobs:
       run: python3 scripts/build_sqlcipher.py
 
     - name: Install Rust
-      uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # pinned toolchain installer
+      uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # pinned toolchain installer
       with:
         toolchain: 1.99.1
 
@@ -208,7 +208,7 @@ jobs:
       run: python3 scripts/build_sqlcipher.py
 
     - name: Install Rust
-      uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # pinned toolchain installer
+      uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # pinned toolchain installer
       with:
         toolchain: 1.99.1
 
@@ -233,7 +233,7 @@ jobs:
       run: python3 scripts/build_sqlcipher.py
 
     - name: Install Rust
-      uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # pinned toolchain installer
+      uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # pinned toolchain installer
       with:
         toolchain: 1.99.1
         components: llvm-tools-preview
@@ -273,7 +273,7 @@ jobs:
       run: python3 scripts/build_sqlcipher.py
 
     - name: Install Rust
-      uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # pinned toolchain installer
+      uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # pinned toolchain installer
       with:
         toolchain: 1.99.1
 
@@ -311,7 +311,7 @@ jobs:
       run: python3 scripts/build_sqlcipher.py
 
     - name: Install Rust
-      uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # pinned toolchain installer
+      uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # pinned toolchain installer
       with:
         toolchain: 1.99.1
 
@@ -350,7 +350,7 @@ jobs:
       run: python3 scripts/build_sqlcipher.py
 
     - name: Install Rust
-      uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # pinned toolchain installer
+      uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # pinned toolchain installer
       with:
         toolchain: 1.99.1
 
@@ -381,11 +381,11 @@ jobs:
     - name: Check HTTP and MCP latency with durable auditing
       run: make service-perf CARGO_FLAGS=--locked
 
-    - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
       with:
         node-version: '24'
 
-    - uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # v10.3.2
+    - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       with:
         version: '0.13.4'
 
@@ -436,7 +436,7 @@ jobs:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       with:
         persist-credentials: false
-    - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # pinned toolchain installer
+    - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # pinned toolchain installer
       with:
         toolchain: 1.99.1
     - name: Install auditor
